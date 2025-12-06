@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Acerca - Sabor y pecado</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="scss/styles.css">
+  <link rel="stylesheet" href="css/reglas.css">
+  <link rel="icon" type="favicon/png" sizes="512x512" href="img/favicon.png">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-transparent">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Sabor y pecado</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="menu.html">Menú</a></li>
+          <li class="nav-item"><a class="nav-link" href="servicios.html">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+          <li class="nav-item"><a class="nav-link" href="promos.html">Promos</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="acerca.html">Acerca</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+<header style="position:relative; height:42vh; overflow:hidden;">
+  <video autoplay muted loop playsinline style="width:100%; height:100%; object-fit:cover;">
+    <source src="videos/video3.mp4" type="video/mp4">
+  </video>
+  <div style="position:absolute; inset:0; display:flex; align-items:center; justify-content:center; color:#fff;">
+    <h1 style="background:rgba(0,0,0,0.35); padding:0.6rem 1rem; border-radius:8px;">Acerca de Sabor y pecado</h1>
+  </div>
+</header>
+
+<main class="container">
+  <h2>Acerca de nosotros</h2>
+  <div class="accordion" id="faqAccordion">
+    <div class="accordion-item">
+      <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1">Quienes somos?</button></h2>
+      <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion"><div class="accordion-body">Somos un Restaurante de alta gama como medi gama que ofrecemos delicias marinas y cocteles totalmente frescos y con la mejor calidad.
+      </div></div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2">Por que somos los mejores en la comida marina?</button></h2>
+      <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Contamos con proveedores locales que proveen los productos maritimos frescos todos lo dias.</div></div>
+    </div>
+  </div>
+</main>
+
+<main class="container">
+  <h2>Preguntas frecuentes</h2>
+  <div class="accordion" id="faqAccordion">
+    <div class="accordion-item">
+      <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1">¿Aceptan reservaciones?</button></h2>
+      <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion"><div class="accordion-body">Sí, puede reservar online o por teléfono.</div></div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2">¿Hay estacionamiento?</button></h2>
+      <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Contamos con estacionamiento limitado.</div></div>
+    </div>
+  </div>
+</main>
+
+<section class="iconografia">
+  <h2>¿Qué nos hace únicos?</h2>
+
+  <div class="iconos">
+    <div class="icon-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png" alt="">
+      <h4>Mariscos frescos</h4>
+      <p>Directo del mar a tu mesa con el mejor sabor posible</p>
+    </div>
+
+    <div class="icon-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/2738/2738730.png" alt="">
+      <h4>Bebidas tropicales </h4>
+      <p>Cocteles y bebidas naturales todas por un precio de </p>
+    </div>
+
+    <div class="icon-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/3075/3075997.png" alt="">
+      <h4>Contamos con servicio de reservas</h4>
+      <p>Para las temporadas altas podes agendar tu mesa para la fecha que eligas</p>
+    </div>
+
+    <div class="icon-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/3617/3617188.png" alt="">
+      <h4>Contamos con diferentes formas de pago</h4>
+      <p>EFECTIVO / SIMPE / USD / BTC / ETHEREUM</p>
+    </div>
+  </div>
+</section>
+
+
+  <button id="topBtn" class="top-btn" title="Subir">↑</button>
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

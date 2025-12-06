@@ -1,0 +1,12 @@
+
+@media (max-width: 380px) {
+  .card-dish img {
+    max-height: 180px;
+  }
+  h1, h2 {
+    font-size: 1.4rem;
+  }
+  .cards {
+    grid-template-columns: 1fr !important;
+  }
+}

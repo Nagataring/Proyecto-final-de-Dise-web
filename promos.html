@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sabor y pecado</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="scss/styles.css">
+  <link rel="stylesheet" href="css/reglas.css">
+  <link rel="icon" type="favicon/png" sizes="512x512" href="img/favicon.png">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-transparent">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Sabor y pecado</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="menu.html">Menú</a></li>
+          <li class="nav-item"><a class="nav-link" href="servicios.html">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+          <li class="nav-item"><a class="nav-link" href="promos.html">Promos</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="acerca.html">Acerca</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+<header style="position:relative; height:55vh; overflow:hidden;">
+  <video autoplay muted loop playsinline style="width:100%; height:100%; object-fit:cover;">
+    <source src="videos/video2.mp4" type="video/mp4">
+  </video>
+  <div style="position:absolute; inset:0; display:flex; align-items:center; justify-content:center; color:#fff;">
+    <h1 style="background:rgba(0, 0, 0, 0.279); padding:0.6rem 1rem; border-radius:8px;">Promociones</h1>
+  </div>
+</header>
+
+<main class="container">
+  <div class="row g-3 mt-3">
+    <div class="col-md-6"><div class="card p-3"><img src="img/img5.png" alt=""><h4>Oferta 1: por la contra de 2 platos Gustos del Mar se .</h4></div></div>
+    <div class="col-md-6"><div class="card p-3"><img src="img/img6.png" alt=""><h4>Oferta 2: por la compra de 2 bocas incluye cualquier bebida natual que prefiera.</h4></div></div>
+  </div>
+  <div style="margin-top:1rem;"><button id="openPromo" class="btn btn--primary">Descargar  </button></div>
+</main>
+
+
+  <button id="topBtn" class="top-btn" title="Subir">↑</button>
+
+  <div id="promoModal" style="display:none; position:fixed; inset:0; align-items:center; justify-content:center; background:rgba(0,0,0,0.6); z-index:2000;">
+    <div style="background:#fff; padding:1.5rem; border-radius:12px; max-width:520px; width:90%; text-align:center;">
+      <h4>Descarga nuestro menu y promociones</h4>
+      <p>Pulsa el botón para descargar el PDF de promociones.</p>
+      <button id="dlPromo" class="btn btn--primary">Descargar menu y promociones</button>
+      <button id="closePromo" class="btn" style="margin-left:8px;">Cerrar</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
